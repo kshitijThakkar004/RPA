@@ -1,0 +1,14 @@
+﻿{
+  "Name": "✕LoginGet access to you…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "fqq3RtPGDUC7peXxTZ9Whg",
+  "Reference": "kaAwmj82k0SDHP9_nEwr1g/fqq3RtPGDUC7peXxTZ9Whg",
+  "ParentRef": "kaAwmj82k0SDHP9_nEwr1g/YiX23ZLMb0innIvNQZnLQA",
+  "Created": "2026-04-27T08:30:31.3564205Z",
+  "Updated": "2026-04-27T08:30:31.3564205Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

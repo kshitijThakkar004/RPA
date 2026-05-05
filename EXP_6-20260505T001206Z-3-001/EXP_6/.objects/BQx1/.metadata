@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome All products  Books to Scrape - Sandbox",
+  "Type": "App",
+  "Id": "BQx1-mHVvU6V5bC7zOoxfQ",
+  "Reference": "FPgHkIRriU-rGeUibuvYiQ/BQx1-mHVvU6V5bC7zOoxfQ",
+  "Created": "2026-04-16T17:56:16.947181Z",
+  "Updated": "2026-04-16T17:56:16.947181Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Amazon.in  shoes",
+  "Type": "Screen",
+  "Id": "gEswyXPD0kialH3iq2wv-g",
+  "Reference": "m4BqXeJJEkaU2-xlKt4Jog/gEswyXPD0kialH3iq2wv-g",
+  "ParentRef": "m4BqXeJJEkaU2-xlKt4Jog/80ct3v9IAEGVcvxxkjwSjg",
+  "Created": "2026-04-16T20:26:27.9600535Z",
+  "Updated": "2026-04-16T20:26:27.9600535Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

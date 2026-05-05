@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Amazon.in  shoes",
+  "Type": "App",
+  "Id": "JfT-VmNuR0u4I7UcHATVgg",
+  "Reference": "m4BqXeJJEkaU2-xlKt4Jog/JfT-VmNuR0u4I7UcHATVgg",
+  "Created": "2026-04-16T20:26:27.9254856Z",
+  "Updated": "2026-04-16T20:26:27.9254856Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

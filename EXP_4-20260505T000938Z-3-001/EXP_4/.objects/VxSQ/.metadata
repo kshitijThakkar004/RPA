@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome CARS - Google Search",
+  "Type": "App",
+  "Id": "VxSQ_TzG90eJCI5CevvyGA",
+  "Reference": "kaAwmj82k0SDHP9_nEwr1g/VxSQ_TzG90eJCI5CevvyGA",
+  "Created": "2026-04-16T16:04:30.254357Z",
+  "Updated": "2026-04-16T16:04:30.254357Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

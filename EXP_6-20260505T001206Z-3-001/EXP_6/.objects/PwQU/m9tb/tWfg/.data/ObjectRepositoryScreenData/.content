@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="SEkFAQKGO06p4L_vQNubLg" Reference="FPgHkIRriU-rGeUibuvYiQ/tWfgRaJeb0Si0emG2BHhAA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="i4-o5bahQkafYyAlojvm-Q" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAInSURBVFhHrZe/TgJBEMZ5BB6BR6C2srLVaC/0FtppB4n20AtBK2KhNtLQiI1WSGElDVbYmFwCjVaf+Y5bOIb9e9wv2dzlbm/nm9nZ3blCwRMARQBVAB0AIwARVvCez/iuwr7y+8wAKAFoCoM+UExJjudN4nFDjpqBhhzbSeL1RI60BRzLLxoAyj7Gn9+nOG2+4uC8j92Tp/h60/tENP+VXRUcsyztreHjOQ3TYGHnOr5WLwdLIaXDLkpHXTy+fMnPFOZIJHNuNV5vD1Hcu0WtPUQ003tKgRTCqwHa2FwlroQ7a76hfHyPyXQmX2kZjX/kozTriZmE3gg9p3HpNcVYPHWxmgoAN/KtYvI9i0OaNs5EU3nAxnlnv0Cayjjn3kg8uAh75WqwNK4aBQXCja1IAdxetTC8tdZQPka58rAhgC0DVWv4663hhvdk/6K/YZzTlIEOBfAQ0cL1rYORkQIadx+ymw8jCtAeMlxGtgxnZCiQG5Gtn4OIArQ41nFuGAXINS+hQLZObxyvgKxRME6Bi/Q+wJZRQDwFxiS0kZOAOAmNy9BGTgLiZWjciGzkJKCituLgPMhJwOJYTorOIHIQ0PE+jnXkIGC9MgqNwpYCFkexEOAsydJsIUBfkhGfolTBEk0ZZ50Yzf9kFx3molThW5bTIAsTVsOe3rvLckVIJDxxey5JciIoMQ1wDP2c+5BEI3S75sZGw2Fe20j9nlOM7fecfbw9/gev5Fg6+x2CGQAAAABJRU5ErkJggg==" Reference="FPgHkIRriU-rGeUibuvYiQ/tWfgRaJeb0Si0emG2BHhAA" Selector="&lt;html app='chrome.exe' title='2,000 Software Developer Job Vacancies in Mumbai, Maharashtra | Indeed' /&gt;" Url="https://in.indeed.com/jobs?q=Software+Developer&amp;l=Mumbai%2C+Maharashtra&amp;radius=25&amp;from=searchOnDesktopSerp&amp;vjk=5fafbc110b306aaf" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="72340538f158aebf8c0f0722b095422e.jpg" xmlns="">0jjrRRsNg4067dXDbamxN5Q</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

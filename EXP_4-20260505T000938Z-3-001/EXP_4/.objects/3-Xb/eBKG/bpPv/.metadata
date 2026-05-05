@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Task Switching",
+  "Type": "Screen",
+  "Id": "bpPv2c9Y2k22wOlntQTiLA",
+  "Reference": "kaAwmj82k0SDHP9_nEwr1g/bpPv2c9Y2k22wOlntQTiLA",
+  "ParentRef": "kaAwmj82k0SDHP9_nEwr1g/eBKGy4cIUEqkFa7mIYvVag",
+  "Created": "2026-04-16T16:38:03.5029242Z",
+  "Updated": "2026-04-16T16:38:03.5029242Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

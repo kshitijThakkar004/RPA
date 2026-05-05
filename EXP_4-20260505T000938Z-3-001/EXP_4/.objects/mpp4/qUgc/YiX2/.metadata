@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Online Shopping Site for Mobiles, Elec",
+  "Type": "Screen",
+  "Id": "YiX23ZLMb0innIvNQZnLQA",
+  "Reference": "kaAwmj82k0SDHP9_nEwr1g/YiX23ZLMb0innIvNQZnLQA",
+  "ParentRef": "kaAwmj82k0SDHP9_nEwr1g/qUgcm1R9ykiBWyepAM9CWg",
+  "Created": "2026-04-27T08:28:29.2698095Z",
+  "Updated": "2026-04-27T08:28:29.2698095Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
